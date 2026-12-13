@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Your 'quick call' at 6:58 p.m. ran till nine; I nodded like a "
-    "team player while quietly rewriting my resume inside the deck "
-    "you were sharing."
+    "$98,150 next Friday: one sleepy whale mistakes the one-minute "
+    "chart for a heart monitor, panics, and market-buys the dip "
+    "that wasn't."
 )
 
 def main():
