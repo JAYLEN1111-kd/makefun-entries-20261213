@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "$98,150 next Friday: one sleepy whale mistakes the one-minute "
-    "chart for a heart monitor, panics, and market-buys the dip "
-    "that wasn't."
+    "The 400-line config was for scalability; hello world now has "
+    "retries, dashboards, and a YAML file that greets me by name "
+    "every morning."
 )
 
 def main():
