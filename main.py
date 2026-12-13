@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "Being human: forced updates, no refund window, bugs shipped "
-    "daily, and the battery dies just before the good part. ★★☆☆☆"
+    "3 a.m.: cold lasagna straight from the tray, a whisper about "
+    "'evening out the edges,' and tomorrow the cat takes the blame "
+    "— the cat was asleep in my crisper."
 )
 
 def main():
