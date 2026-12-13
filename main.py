@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "I added 400 lines of config so 'hello world' would be scalable, "
-    "observable, and legally distinct from every tutorial; the YAML "
-    "now greets me back."
+    "The 400-line config was for scalability; hello world now has "
+    "retries, dashboards, and a YAML file that greets me by name "
+    "every morning."
 )
 
 def main():
