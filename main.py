@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "3 a.m.: cold lasagna straight from the tray, a whisper about "
-    "'evening out the edges,' and tomorrow the cat takes the blame "
-    "— the cat was asleep in my crisper."
+    "Your 'quick call' at 6:58 p.m. ran till nine; I nodded like a "
+    "team player while quietly rewriting my resume inside the deck "
+    "you were sharing."
 )
 
 def main():
