@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "The 400-line config was for scalability; hello world now has "
-    "retries, dashboards, and a YAML file that greets me by name "
-    "every morning."
+    "★★☆☆☆: Generous with tips, ruthless at 2:47 a.m. — bought a "
+    "sleep app, stayed up reviewing it, and still pays for three "
+    "subscriptions he has never opened."
 )
 
 def main():
