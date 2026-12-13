@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "★★☆☆☆: Generous with tips, ruthless at 2:47 a.m. — bought a "
-    "sleep app, stayed up reviewing it, and still pays for three "
-    "subscriptions he has never opened."
+    "★★★☆☆: Forty-one deaths to one spike pit, a noodle break "
+    "mid-boss, and 900 potions saved for a rainy day that never "
+    "comes; I only get three lives."
 )
 
 def main():
