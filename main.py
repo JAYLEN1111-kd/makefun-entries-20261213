@@ -1,9 +1,8 @@
 import os
 
 LINE = (
-    "★★★☆☆: Forty-one deaths to one spike pit, a noodle break "
-    "mid-boss, and 900 potions saved for a rainy day that never "
-    "comes; I only get three lives."
+    "Being human: forced updates, no refund window, bugs shipped "
+    "daily, and the battery dies just before the good part. ★★☆☆☆"
 )
 
 def main():
